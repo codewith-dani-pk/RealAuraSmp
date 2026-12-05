@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "Real_AuraSmp",
   "bot-account": {
-    "username": "DarkZyroxBot1.0",
+    "username": "RealAura",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "DarkZyroxBot1.0",
-    "port": 27778,
+    "ip": "RealAuraSmp.aternos.me",
+    "port": 49565,
     "version": "1.20.1",
     "try-creative": false
   },
@@ -32,8 +32,8 @@
       "repeat-delay": 120,
       "messages": [
         "I'm a regular player",
-        "Subscribe to DarkZyroxYt!",
-        "Join DarkZyroxYT dc server https://discord.gg/8AHzsrMquH"
+        "Hlo",
+        "Koi ha"
       ]
     },
     "chat-log": true,
